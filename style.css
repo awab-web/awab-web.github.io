@@ -4,12 +4,12 @@ font-family:aril,sans-serif;
 margin:0;
 padding:20px;
 }
-#cart{ 
+main{ 
 background-color:#ffffff;
 border:1px solid #cbd4ea;
 max-width:360px;
-margin:40px auto;
-padding:24px;
+margin:30px auto;
+padding:15px;
 border-radius:16px;
 text-align:center;
 }
@@ -31,6 +31,8 @@ font-size:14px;
 cursor:pointer;
 }
 h1{
+background-color: #E6E3F4;
+border-radius: 15px;
 font-size:26px;
 margin-bottom:8px;
 }
@@ -49,3 +51,35 @@ font-size:16px;
 font-weight:bold;
 cursor:pointer;
 }
+#cart{
+background-color: #CDCC70;
+margin:0px auto;
+}
+#alaol{
+  background-color: #B2DEEE;
+}
+#althany{
+  background-color: #F9BFC0;
+}
+#althalth{
+background-color: #dcfcef;  
+}
+hr{
+margin: 15px;
+}
+mark{
+border-radius: 50px; 
+border: 1px solid #858487;
+padding: 3px 6px;
+}
+h2{
+  background-color: #363636;
+  color: #FFFDFC;
+border-radius: 15px;
+font-size:26px;
+margin-bottom:8px;
+}
+
+small{
+text-align: center;  
+  }
