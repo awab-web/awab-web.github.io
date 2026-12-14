@@ -1,71 +1,134 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8" />
-<meta name="description" content="تعلم البرمجه مع موقعي التعليمي وهاذ الموقع صمم اساساً للتجارب وإعطا المعلومات الكافيه لاماكن التعلم المجانيه" />
-<title>تعلم HTML من خلال تتبع الاحداث </title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم برمجة المواقع من الصفر حتى الاحتراف | HTML و CSS و JavaScript</title>
+    <meta name="description" content="هل تريد تعلم بناء مواقع الويب من الصفر؟ دليلك الشامل لتعلم HTML و CSS و JavaScript خطوة بخطوة، مع أفضل القنوات والمواقع العربية المجانية، ومشاريع عملية للمبتدئين.">
+    <meta name="keywords" content="تعلم البرمجة, تعلم تطوير الويب, HTML, CSS, JavaScript, تعلم html من الصفر, كورس برمجة مجاني, بناء مواقع, برمجة للمبتدئين">
+    <meta name="author" content="فريق تعلم الويب">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2b6cb0">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://awab-web.github.io/">
+    <meta property="og:title" content="تعلم برمجة المواقع من الصفر حتى الاحتراف">
+    <meta property="og:description" content="دليلك الشامل لتعلم HTML و CSS و JavaScript مع أفضل المصادر العربية المجانية. ابدأ رحلتك في عالم البرمجة اليوم.">
+    <meta property="og:locale" content="ar_AR">
+    <link rel="canonical" href="https://awab-web.github.io/">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main id="cart" >
-<span id="name-new" class="new">متاح للعمل</span>
-<button id="meta-new" type="button">الوضع الليلي</button>
-<p class="new">مطور ويب مبتدى</p>
-<p> ابني صفحات ويب عصريه وتفاعليه<br>خطوه بخطوه .</p>
-<button id="meta-old" type="button">تحويل الحاله الى مشغول</button>
-</main>
 
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="profile-info">
+                <span class="role-badge">منصة تعلم تطوير الويب</span>
+                <div class="status-box">
+                    <span id="status-indicator" class="dot available"></span>
+                    <span id="status-text">متاح للتعلم</span>
+                    <button id="toggle-status-btn" class="btn-small">تغيير الحالة</button>
+                </div>
+            </div>
+            <button id="theme-toggle" class="btn-theme" aria-label="تبديل الوضع الليلي">الوضع الليلي 🌙</button>
+        </div>
+    </header>
 
-<main id="alaol">
-<h1>بناء صفحات الويب</h1>
-<p>السلام عليكم ورحمه الله وبركاته</p>
-<p>اعزائي الطلاب لمن يبحث عن طرق لبناء مواقع بلغات الويب </p>
-<p>في هذا الموقع نقدم لكم ابرز المعلمين والقنوات المتبعه والمجانيه والعربيه ايضاً لتعلم لغات البرمجه</p>
-<p>والغات التي سيساعد بها هذا الموقع 3 لغات اساسيه للويب واما بالنسبه لاي لغه خارج الويب سيتم ذكرها انشاء الله قريبا</p>
-</main>
-<hr>
-<main id="althany">
-<h2> اولاً ماهي لغات الويب </h2>
-<h3>1-html</h3>
-<h4>وهذه اللغه هي الهيكل الاساسي ولايصلح اي موقع بدونها </h4>
-<h3>2-css</h3>
-<h4>هذه اللغه هي التي تعمل لتلوين وترتيب الاشكال في الموقع </h4>
-<h3>3-javascript</h3>
-<h4>وهذه اللغه تعمل كمحرك للموقع فبدونها يبقى الموقع مشلولاً بلا حركه</h4>
-</main>
-<hr>
-<main id="althalth">
-<h2>ثانياً القنوات والمواقع العربيه التي تخدم هذه اللغات</h2>
-<h3>1-قناه وموقع<em>octucode</em> للاستاذ القدير ابراهيم عادل</h3>
-<h4><mark>كيف اجد الموقع؟</mark></h4>
-<h5>ادخل على اي متصفح واكتب هذا الاسم <strong>octucode</strong> او من خلال الرابط مباشره</h5>
-<a target="_blank" href="https://octucode.com/index.html" >اضغط هنا</a>
+    <main class="container">
+        <section class="hero">
+            <h1>تعلم برمجة المواقع من الصفر حتى الاحتراف خطوة بخطوة</h1>
+            <p>السلام عليكم ورحمة الله وبركاته. أهلاً بك في دليلك الأول لتعلم تطوير الويب. إذا كنت مبتدئًا ولا تعرف من أين تبدأ، فأنت في المكان الصحيح. هنا سنشرح لك بأسلوب مبسط كيف تبني موقعك الأول بنفسك، وما هي اللغات التي تحتاجها، وما هو الترتيب الصحيح لتعلمها، وأفضل المصادر العربية المجانية التي ستختصر عليك شهورًا من التشتت.</p>
+            <p>تطوير الويب اليوم أصبح من أكثر المهارات المطلوبة في سوق العمل، ويمكنك تعلمه من هاتفك أو جهازك مجانًا، بدون أي خبرة سابقة. كل ما تحتاجه هو الاستمرارية والتطبيق العملي مع كل درس.</p>
+        </section>
 
+        <section class="languages-section">
+            <h2>أولاً: ما هي لغات الويب الأساسية؟</h2>
+            <p>لإنشاء أي موقع إلكتروني متكامل يعمل على المتصفحات، ستحتاج إلى إتقان ثلاث لغات رئيسية تتكامل مع بعضها البعض، مثل البناء تمامًا: الأساس، ثم الشكل، ثم الحركة.</p>
 
-<h4><mark>كيف اجد القناه؟</mark></h4>
-<h5>ادخل على اليوتيوب واكتب هذا الاسم <strong>octucode</strong> او من خلال الرابط مباشره</h5>
+            <article class="card">
+                <h3>1. لغة HTML (الهيكل الأساسي)</h3>
+                <p>تُعد HTML لغة الترميز الأساسية التي تُبنى عليها جميع صفحات الويب. وظيفتها تحديد هيكل الصفحة وعناصرها مثل العناوين، الفقرات، الصور، والروابط، ولا يمكن لأي موقع العمل بدونها. هي أول خطوة لكل مبتدئ، وتعلمها سهل جدًا.</p>
+                <pre><code>&lt;!-- مثال بسيط لكود HTML --&gt;
+&lt;h1&gt;مرحباً بك في موقعي&lt;/h1&gt;
+&lt;p&gt;هذه أول فقرة أكتبها بلغة HTML.&lt;/p&gt;</code></pre>
+            </article>
 
-<a target="_blank" href="https://youtube.com/@octucode?si=n-4RBUqN5cz4Q2AX" >اضغط هنا</a>
+            <article class="card">
+                <h3>2. لغة CSS (التصميم والتنسيق)</h3>
+                <p>تعمل لغة CSS على تلوين العناصر، وتحديد الخطوط، وترتيب الأشكال وتوزيعها في الصفحة لتظهر بشكل جذاب ومتجاوب مع مختلف أحجام الشاشات (الهواتف والحواسيب). بدون CSS سيظهر موقعك كنص عادي بلا ألوان ولا تنسيق.</p>
+                <pre><code>/* مثال بسيط لكود CSS */
+h1 {
+    color: #2b6cb0;
+    text-align: center;
+}</code></pre>
+            </article>
 
-<hr>
-<h3>2-قناه وموقع <em>Elzero web school</em></h3>
-<h4><mark>كيف اجد الموقع؟</mark></h4>
-<h5>ادخل على اي متصفح واكتب هذا الاسم <strong>Elzero web school</strong> او من خلال الرابط مباشره</h5>
-<a target="_blank" href="https://elzero.org" >اضغط هنا</a>
+            <article class="card">
+                <h3>3. لغة JavaScript (التفاعل والحركة)</h3>
+                <p>تعمل JavaScript كمحرك ديناميكي للموقع؛ فهي المسؤولة عن التفاعل مع المستخدم، مثل تشغيل الأزرار، تبديل الوضع الليلي، التحقق من البيانات، وجلب المعلومات دون إعادة تحميل الصفحة.</p>
+                <pre><code>// مثال بسيط لكود JavaScript
+console.log("أهلاً بك في عالم البرمجة التفاعلية!");</code></pre>
+            </article>
+        </section>
 
-<h4><mark>كيف اجد القناه؟</mark></h4>
-<h5>ادخل على اليوتيوب واكتب هذا الاسم <strong>Elzero web school</strong> او من خلال الرابط مباشره</h5>
+        <section class="path-section">
+            <h2>ثانياً: ما هو الترتيب الصحيح للتعلم؟</h2>
+            <h3>المرحلة 1: تعلم HTML</h3>
+            <p>ابدأ بتعلم العناصر الأساسية، وكيف تنشئ صفحة فيها عنوان وفقرات وصور وروابط وقوائم.</p>
+            <h3>المرحلة 2: تعلم CSS</h3>
+            <p>بعدها تعلم كيف تنسق صفحتك، وتغير الألوان والخطوط، وتجعل الموقع متجاوبًا مع الجوال.</p>
+            <h3>المرحلة 3: تعلم JavaScript</h3>
+            <p>أخيرًا تعلم كيف تجعل موقعك تفاعليًا، وكيف تتعامل مع الأزرار والنماذج والبيانات.</p>
+            <h3>المرحلة 4: بناء مشاريع حقيقية</h3>
+            <p>لا تكتفي بالمشاهدة، طبّق بعد كل درس مشروعًا صغيرًا. التطبيق هو ما يجعلك تحترف فعلًا.</p>
+        </section>
 
-<a target="_blank" href="https://youtube.com/@elzerowebschool?si=zTVZnJTS9XKTs35E" >اضغط هنا</a>
+        <section class="resources-section">
+            <h2>ثالثاً: أفضل القنوات والمواقع العربية لتعلم البرمجة</h2>
+            <p>جمعنا لك أبرز المصادر العربية المجانية والموثوقة التي تقدم شروحات عملية ومشاريع تطبيقية:</p>
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3>1. منصة وقناة OctuCode (أ. إبراهيم عادل)</h3>
+                    <p>تقدم مسارات تعليمية منظمة وتطبيقية لتعلم أساسيات البرمجة ولغات الويب بأسلوب مبسط يناسب المبتدئين تماماً.</p>
+                    <div class="links">
+                        <a href="https://octucode.com" target="_blank" rel="noopener noreferrer" class="btn-link">زيارة موقع OctuCode</a>
+                        <a href="https://youtube.com/@octucode" target="_blank" rel="noopener noreferrer" class="btn-link secondary">زيارة قناة OctuCode على يوتيوب</a>
+                    </div>
+                </article>
+                <article class="resource-card">
+                    <h3>2. أكاديمية الزيرو Elzero Web School (أ. أسامة محمد)</h3>
+                    <p>تُعد من أكبر المراجع العربية لتعلم تطوير الويب، حيث توفر دورات شاملة، تكليفات برمجية، ومسارات تعليمية متكاملة مجاناً.</p>
+                    <div class="links">
+                        <a href="https://elzero.org" target="_blank" rel="noopener noreferrer" class="btn-link">زيارة موقع Elzero Web School</a>
+                        <a href="https://youtube.com/@elzerowebschool" target="_blank" rel="noopener noreferrer" class="btn-link secondary">زيارة قناة Elzero على يوتيوب</a>
+                    </div>
+                </article>
+                <article class="resource-card">
+                    <h3>3. قناة Abdelrahman Gamal (أ. عبد الرحمن جمال)</h3>
+                    <p>تتميز القناة بشروحات سريعة ومباشرة ومركزة للغات HTML و CSS و JavaScript مع تطبيقات عملية لبناء مشاريع حقيقية.</p>
+                    <div class="links">
+                        <a href="https://youtube.com/@abdelrahmangamal" target="_blank" rel="noopener noreferrer" class="btn-link secondary">زيارة قناة Abdelrahman Gamal على يوتيوب</a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-<hr>
-<h3>3-قناه بدون موقع <em>Abdelrahman Gamal</em></h3>
-<h4><mark>كيف اجد القناه؟</mark></h4>
-<h5>ادخل على اليوتيوب واكتب هذا الاسم<strong>Abdelrahman Gamal</strong> او من خلال الرابط مباشره</h5>
-<a target="_blank" href="https://youtube.com/@abdelrahmangamal?si=dapqC7_JNd-2ciX0" >اضغط هنا</a>
+        <section class="faq-section">
+            <h2>أسئلة شائعة للمبتدئين</h2>
+            <h3>كم أحتاج من الوقت لتعلم تطوير الويب؟</h3>
+            <p>إذا كنت تدرس ساعة يوميًا بتركيز وتطبيق عملي، يمكنك إتقان الأساسيات وبناء موقعك الأول خلال شهرين إلى ثلاثة أشهر.</p>
+            <h3>هل أحتاج إلى جهاز قوي للبرمجة؟</h3>
+            <p>لا أبدًا، تعلم HTML و CSS و JavaScript لا يحتاج إلى جهاز قوي، يكفي أي جهاز يشغل المتصفح ومحرر نصوص.</p>
+            <h3>هل تعلم البرمجة مجاني؟</h3>
+            <p>نعم، جميع المصادر المذكورة في هذه الصفحة مجانية تمامًا، ويمكنك البدء اليوم بدون دفع أي مبلغ.</p>
+        </section>
+    </main>
 
-</main>
-<script src="game.js"></script>
+    <footer>
+        <div class="container">
+            <p>دليلك لتعلم تطوير الويب &copy; 2026 | وسيتم إضافة لغات وتقنيات أخرى إن شاء الله قريباً.</p>
+        </div>
+    </footer>
+
+    <script src="game.js"></script>
 </body>
   </html>
